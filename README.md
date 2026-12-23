@@ -1,3 +1,3 @@
-# Runway to Excellence
+# Equipment Survey
 
-Opening video for the Runway to Excellence program, Curaçao International Airport. YCP Renoir for Curaçao Airport Partners.
+Opening video for the Equipment Survey, Curaçao International Airport. YCP Renoir for Curaçao Airport Partners.
